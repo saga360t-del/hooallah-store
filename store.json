@@ -5,10 +5,24 @@
       "name": "قرآن با ترجمه فارسی (نمونه)",
       "type": "quran",
       "version": "1.0.0",
-      "description": "بسته نمونه قرآن با ترجمه فارسی",
+      "description": "شامل سوره حمد و اخلاص",
       "author": "HooAllah",
       "sizeLabel": "۵ KB",
-      "downloadUrl": "https://github.com/saga360t-del/hooallah-store/raw/main/quran-sample.zip"
+      "downloadUrl": "",
+      "manifestUrl": "https://raw.githubusercontent.com/saga360t-del/hooallah-store/main/manifest.json",
+      "contentUrl": "https://raw.githubusercontent.com/saga360t-del/hooallah-store/main/content.json"
+    },
+    {
+      "id": "quran-kawthar-1",
+      "name": "سوره کوثر با ترجمه",
+      "type": "quran",
+      "version": "1.0.0",
+      "description": "بسته مستقل سوره کوثر",
+      "author": "HooAllah",
+      "sizeLabel": "۲ KB",
+      "downloadUrl": "",
+      "manifestUrl": "https://raw.githubusercontent.com/saga360t-del/hooallah-store/main/manifest-kawthar.json",
+      "contentUrl": "https://raw.githubusercontent.com/saga360t-del/hooallah-store/main/content-kawthar.json"
     }
   ]
 }
