@@ -1,0 +1,14 @@
+{
+  "packages": [
+    {
+      "id": "quran-sample-1",
+      "name": "قرآن با ترجمه فارسی (نمونه)",
+      "type": "quran",
+      "version": "1.0.0",
+      "description": "بسته نمونه قرآن با ترجمه فارسی",
+      "author": "HooAllah",
+      "sizeLabel": "۵ KB",
+      "downloadUrl": "https://github.com/saga360t-del/hooallah-store/raw/main/quran-sample.zip"
+    }
+  ]
+}
