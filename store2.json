@@ -1,14 +1,14 @@
 {
   "packages": [
     {
-      "id": "quran-sample-1",
-      "name": "قرآن با ترجمه فارسی (نمونه)",
+      "id": "quran-salem-1",
+      "name": "قرآن با ترجمه فارسی (سالم)",
       "type": "quran",
       "version": "1.0.0",
       "description": "شامل سوره حمد و اخلاص",
       "author": "HooAllah",
       "sizeLabel": "۵ KB",
-      "downloadUrl": "https://github.com/saga360t-del/hooallah-store/raw/main/quran-sample.zip"
+      "downloadUrl": "https://github.com/saga360t-del/hooallah-store/raw/main/quran-salem.zip"
     }
   ]
 }
